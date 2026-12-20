@@ -1,0 +1,14 @@
+{
+  "name": "deco-flop-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FLOP agent hardening: cap 100 verified live, persistent state + backoff for ip_daily_budget and faucet_busy.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
